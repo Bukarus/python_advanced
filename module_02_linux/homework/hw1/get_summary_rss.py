@@ -15,10 +15,26 @@ $ ps aux > output_file.txt
 
 
 def get_summary_rss(ps_output_file_path: str) -> str:
-    ...
+    list_of_names_sizes = ['Кб', 'Мб', 'Гб', 'Тб']
+    level = -1
+    total_rss = 0
+    with open(ps_output_file_path, 'r', encoding='utf-8') as file:
+        file = file.readlines()[1:]
+        for line in file:
+            if line.strip():
+                columns = line.split()
+                total_rss += int(columns[5])
+                # print(columns[5], '---', columns)
+    while total_rss >= 1024:
+        total_rss /= 1024
+        total_rss = round(total_rss, 2)
+        level += 1
+    result = f"{total_rss} {list_of_names_sizes[level]}" if level >= 0 else f"{total_rss}"
+    return result
+
 
 
 if __name__ == '__main__':
-    path: str = 'PATH_TO_OUTPUT_FILE'
+    path: str = '/home/user/PycharmProjects/python_advanced/module_02_linux/homework/hw1/output_file.txt'
     summary_rss: str = get_summary_rss(path)
     print(summary_rss)
