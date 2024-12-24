@@ -1,0 +1,226 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.7  0.2  23284 14332 ?        Ss   08:44   0:11 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    08:44   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    08:44   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-rcu_g]
+root           5  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-rcu_p]
+root           6  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-slub_]
+root           7  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/0:1-rcu_gp]
+root          10  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/0:0H-events_highpri]
+root          11  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u4:0-ext4-rsv-conversion]
+root          12  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-mm_pe]
+root          13  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_tasks_kthread]
+root          14  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_tasks_rude_kthread]
+root          15  0.0  0.0      0     0 ?        I    08:44   0:00 [rcu_tasks_trace_kthread]
+root          16  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/0]
+root          17  0.1  0.0      0     0 ?        I    08:44   0:02 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/0]
+root          19  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/0]
+root          20  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/0]
+root          21  0.0  0.0      0     0 ?        S    08:44   0:00 [cpuhp/1]
+root          22  0.0  0.0      0     0 ?        S    08:44   0:00 [idle_inject/1]
+root          23  0.0  0.0      0     0 ?        S    08:44   0:00 [migration/1]
+root          24  0.0  0.0      0     0 ?        S    08:44   0:00 [ksoftirqd/1]
+root          27  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u5:0-events_unbound]
+root          28  0.0  0.0      0     0 ?        I    08:44   0:01 [kworker/u6:0-events_power_efficient]
+root          29  0.0  0.0      0     0 ?        S    08:44   0:00 [kdevtmpfs]
+root          30  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-inet_]
+root          31  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u5:1-events_power_efficient]
+root          32  0.0  0.0      0     0 ?        S    08:44   0:00 [kauditd]
+root          33  0.0  0.0      0     0 ?        S    08:44   0:00 [khungtaskd]
+root          34  0.0  0.0      0     0 ?        S    08:44   0:00 [oom_reaper]
+root          36  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-write]
+root          37  0.0  0.0      0     0 ?        S    08:44   0:00 [kcompactd0]
+root          38  0.0  0.0      0     0 ?        SN   08:44   0:00 [ksmd]
+root          40  0.0  0.0      0     0 ?        SN   08:44   0:00 [khugepaged]
+root          41  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kinte]
+root          42  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kbloc]
+root          43  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-blkcg]
+root          44  0.0  0.0      0     0 ?        S    08:44   0:00 [irq/9-acpi]
+root          45  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-tpm_d]
+root          46  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ata_s]
+root          47  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-md]
+root          48  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-md_bi]
+root          49  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-edac-]
+root          50  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-devfr]
+root          51  0.0  0.0      0     0 ?        S    08:44   0:00 [watchdogd]
+root          53  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/1:1H-kblockd]
+root          54  0.0  0.0      0     0 ?        S    08:44   0:01 [kswapd0]
+root          55  0.0  0.0      0     0 ?        S    08:44   0:00 [ecryptfs-kthread]
+root          56  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kthro]
+root          57  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-acpi_]
+root          58  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_0]
+root          59  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_]
+root          60  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_1]
+root          61  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_]
+root          63  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-mld]
+root          64  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/0:1H-kblockd]
+root          65  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ipv6_]
+root          73  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-kstrp]
+root          75  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u7:0]
+root          76  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u8:0-ttm]
+root          77  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u9:0-ttm]
+root          90  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-charg]
+root         139  0.0  0.0      0     0 ?        S    08:44   0:00 [scsi_eh_2]
+root         140  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-scsi_]
+root         143  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/1:2H-kblockd]
+root         193  0.0  0.0      0     0 ?        S    08:44   0:00 [jbd2/sda2-8]
+root         194  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ext4-]
+root         242  0.1  0.3  67180 19100 ?        S<s  08:44   0:01 /usr/lib/systemd/systemd-journald
+root         267  0.1  0.0      0     0 ?        I    08:44   0:01 [kworker/u6:3-events_unbound]
+root         285  0.0  0.0      0     0 ?        S    08:44   0:00 [irq/18-vmwgfx]
+root         286  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-ttm]
+root         299  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/u4:1-ext4-rsv-conversion]
+root         319  0.0  0.1  30596  8644 ?        Ss   08:44   0:01 /usr/lib/systemd/systemd-udevd
+root         361  0.0  0.0      0     0 ?        I    08:44   0:00 [kworker/1:3-events]
+systemd+     396  0.1  0.1  17556  7552 ?        Ss   08:44   0:01 /usr/lib/systemd/systemd-oomd
+systemd+     400  0.0  0.2  21704 13312 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-resolved
+root         411  0.0  0.0      0     0 ?        S    08:44   0:00 [psimon]
+avahi        632  0.0  0.0   8664  4352 ?        Ss   08:44   0:00 avahi-daemon: running [user-VirtualBox.local]
+message+     633  0.3  0.1  12136  7040 ?        Ss   08:44   0:04 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+gnome-r+     646  0.0  0.3 365340 16308 ?        Ssl  08:44   0:00 /usr/libexec/gnome-remote-desktop-daemon --system
+polkitd      664  0.1  0.2 384572 10876 ?        Ssl  08:44   0:02 /usr/lib/polkit-1/polkitd --no-debug
+root         674  0.0  0.1 322044  7296 ?        Ssl  08:44   0:00 /usr/libexec/power-profiles-daemon
+root         702  1.6  0.7 1918584 34864 ?       Ssl  08:44   0:23 /usr/lib/snapd/snapd
+root         703  0.0  0.1 321960  7636 ?        Ssl  08:44   0:00 /usr/libexec/accounts-daemon
+root         704  0.0  0.0  18092  2688 ?        Ss   08:44   0:00 /usr/sbin/cron -f -P
+root         705  0.0  0.1 318552  7040 ?        Ssl  08:44   0:00 /usr/libexec/switcheroo-control
+root         719  0.0  0.1  18256  8704 ?        Ss   08:44   0:00 /usr/lib/systemd/systemd-logind
+root         720  0.0  0.2 469372 13936 ?        Ssl  08:44   0:00 /usr/libexec/udisks2/udisksd
+avahi        818  0.0  0.0   8476  1420 ?        S    08:44   0:00 avahi-daemon: chroot helper
+syslog       848  0.0  0.1 222564  6144 ?        Ssl  08:44   0:00 /usr/sbin/rsyslogd -n -iNONE
+root         860  0.0  0.3 345004 19028 ?        Ssl  08:44   0:00 /usr/sbin/NetworkManager --no-daemon
+root         864  0.0  0.1  17376  6272 ?        Ss   08:44   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         882  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-iprt-]
+root         905  0.1  0.0 364316  2688 ?        Sl   08:44   0:01 /usr/bin/VBoxDRMClient
+root         907  0.0  0.0 304452  3976 ?        Sl   08:44   0:00 /usr/sbin/VBoxService
+root         958  0.0  0.2 392108 12664 ?        Ssl  08:44   0:00 /usr/sbin/ModemManager
+root        1116  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-crypt]
+root        1150  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/u8:1]
+root        1531  0.0  0.2  46904 11904 ?        Ss   08:44   0:00 /usr/sbin/cupsd -l
+root        1538  0.0  0.4 120904 22912 ?        Ssl  08:44   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+cups-br+    1552  0.0  0.4 268392 19712 ?        Ssl  08:44   0:00 /usr/sbin/cups-browsed
+kernoops    1565  0.0  0.0  12744  2220 ?        Ss   08:44   0:00 /usr/sbin/kerneloops --test
+root        1569  0.0  0.1 323492  9344 ?        Ssl  08:44   0:00 /usr/sbin/gdm3
+kernoops    1571  0.0  0.0  12744  2316 ?        Ss   08:44   0:00 /usr/sbin/kerneloops
+root        1572  0.0  0.0      0     0 ?        I<   08:44   0:00 [kworker/R-iprt-]
+root        1574  0.0  0.0      0     0 ?        S    08:44   0:00 [iprt-VBoxTscThread]
+rtkit       1641  0.0  0.0  22940  3328 ?        SNsl 08:44   0:00 /usr/libexec/rtkit-daemon
+colord      1733  0.0  0.3 328740 14456 ?        Ssl  08:45   0:00 /usr/libexec/colord
+root        1779  0.0  0.1 325464  9088 ?        Ssl  08:45   0:01 /usr/libexec/upowerd
+root        2085  0.0  0.0      0     0 ?        I<   08:45   0:00 [kworker/u9:1-ttm]
+root        2110  0.0  0.0      0     0 ?        I    08:45   0:01 [kworker/u6:4-events_unbound]
+root        2141  0.0  0.2 251248 10240 ?        Sl   08:47   0:00 gdm-session-worker [pam/gdm-password]
+user        2153  0.2  0.2  21132 12504 ?        Ss   08:47   0:03 /usr/lib/systemd/systemd --user
+user        2159  0.0  0.0  21460  3600 ?        S    08:47   0:00 (sd-pam)
+user        2172  0.0  0.3 124168 14400 ?        S<sl 08:47   0:00 /usr/bin/pipewire
+user        2173  0.0  0.1 106404  5888 ?        Ssl  08:47   0:00 /usr/bin/pipewire -c filter-chain.conf
+user        2176  0.0  0.3 415476 18048 ?        S<sl 08:47   0:00 /usr/bin/wireplumber
+user        2179  0.0  0.2 125156 13692 ?        S<sl 08:47   0:00 /usr/bin/pipewire-pulse
+user        2184  0.0  0.2 325296 10112 ?        SLsl 08:47   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+user        2193  0.1  0.1  10888  6400 ?        Ss   08:47   0:01 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+user        2204  0.0  0.1 693724  7424 ?        Ssl  08:47   0:00 /usr/libexec/xdg-document-portal
+user        2227  0.0  0.1 244336  6016 tty2     Ssl+ 08:47   0:00 /usr/libexec/gdm-wayland-session env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+user        2236  0.0  0.3 306876 16384 tty2     Sl+  08:47   0:00 /usr/libexec/gnome-session-binary --session=ubuntu
+user        2237  0.0  0.1 317976  6144 ?        Ssl  08:47   0:00 /usr/libexec/xdg-permission-store
+root        2286  0.0  0.0   2704  1920 ?        Ss   08:47   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+user        2319  0.0  0.1 162652  6656 ?        Ssl  08:47   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+user        2320  0.0  0.1 100216  5376 ?        Ssl  08:47   0:00 /usr/libexec/gnome-session-ctl --monitor
+user        2337  0.0  0.1 322936  8064 ?        Ssl  08:47   0:00 /usr/libexec/gvfsd
+user        2347  0.0  0.1 468380  7040 ?        Sl   08:47   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+user        2350  0.0  0.3 602872 18432 ?        Ssl  08:47   0:00 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+user        2397  0.0  0.1 382944  7680 ?        Sl   08:47   0:00 /usr/libexec/at-spi-bus-launcher --launch-immediately
+user        2398 11.7  7.6 3990596 366152 ?      Ssl  08:47   2:34 /usr/bin/gnome-shell
+user        2414  0.0  0.1   9608  5120 ?        S    08:47   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+user        2473  0.0  0.1 236068  7552 ?        Sl   08:47   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+user        2488  0.0  0.3 654732 17536 ?        Sl   08:47   0:00 /usr/libexec/gnome-shell-calendar-server
+user        2490  0.0  0.2  39128 11008 ?        Ss   08:47   0:00 /snap/snapd-desktop-integration/253/usr/bin/snapd-desktop-integration
+user        2501  0.0  0.9 591952 43008 ?        Ssl  08:47   0:00 /usr/libexec/evolution-source-registry
+user        2518  0.0  0.1 230232  5760 ?        Ssl  08:47   0:00 /usr/libexec/dconf-service
+user        2552  0.0  0.5 2601744 27112 ?       Sl   08:47   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+user        2553  1.5  1.8 252988 90508 ?        S    08:47   0:19 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.PQB0Y2 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+user        2559  0.3  0.2 397312 11976 ?        Ssl  08:47   0:05 /usr/bin/ibus-daemon --panel disable
+user        2561  0.0  0.1 392192  6656 ?        Ssl  08:47   0:00 /usr/libexec/gsd-a11y-settings
+user        2562  0.0  0.4 421576 20848 ?        Ssl  08:47   0:00 /usr/libexec/gsd-color
+user        2563  0.0  0.2 440340 12160 ?        Ssl  08:47   0:00 /usr/libexec/gsd-datetime
+user        2565  0.0  0.1 467544  7808 ?        Ssl  08:47   0:00 /usr/libexec/gsd-housekeeping
+user        2567  0.0  0.4 420436 20084 ?        Ssl  08:47   0:00 /usr/libexec/gsd-keyboard
+user        2568  0.0  0.5 529096 25732 ?        Ssl  08:47   0:00 /usr/libexec/gsd-media-keys
+user        2570  0.0  0.5 532200 24492 ?        Ssl  08:47   0:00 /usr/libexec/gsd-power
+user        2573  0.0  0.2 332312 11392 ?        Ssl  08:47   0:00 /usr/libexec/gsd-print-notifications
+user        2574  0.0  0.1 539752  6656 ?        Ssl  08:47   0:00 /usr/libexec/gsd-rfkill
+user        2576  0.0  0.1 318228  6016 ?        Ssl  08:47   0:00 /usr/libexec/gsd-screensaver-proxy
+user        2577  0.0  0.5 555324 24064 ?        Sl   08:47   0:00 /usr/libexec/goa-daemon
+user        2579  0.0  0.2 478136 11264 ?        Ssl  08:47   0:00 /usr/libexec/gsd-sharing
+user        2580  0.0  0.1 394492  8064 ?        Ssl  08:47   0:00 /usr/libexec/gsd-smartcard
+user        2582  0.0  0.2 402308  9856 ?        Ssl  08:47   0:00 /usr/libexec/gsd-sound
+user        2583  0.0  0.4 495148 20764 ?        Ssl  08:47   0:00 /usr/libexec/gsd-wacom
+user        2588  0.1  0.6 429604 29460 ?        Sl   08:47   0:01 /snap/snapd-desktop-integration/253/usr/bin/snapd-desktop-integration
+user        2596  0.0  1.3 822952 63352 ?        Sl   08:47   0:01 /usr/libexec/evolution-data-server/evolution-alarm-notify
+user        2639  0.0  0.1 305492  7168 ?        Sl   08:47   0:00 /usr/libexec/gsd-disk-utility-notify
+user        2752  0.0  0.5 899396 24448 ?        Ssl  08:47   0:00 /usr/libexec/evolution-calendar-factory
+user        2762  0.0  0.3 424872 15104 ?        Sl   08:47   0:00 /usr/libexec/gsd-printer
+user        2775  0.0  0.2 750276 11136 ?        Ssl  08:47   0:00 /usr/libexec/gvfs-udisks2-volume-monitor
+user        2788  0.0  0.1 397796  9216 ?        Sl   08:47   0:00 /usr/libexec/goa-identity-service
+user        2811  0.0  0.1 319136  7296 ?        Sl   08:47   0:00 /usr/libexec/ibus-dconf
+user        2812  1.0  0.6 430024 29732 ?        Sl   08:47   0:13 /usr/libexec/ibus-extension-gtk3
+user        2814  0.0  0.1 319096  7168 ?        Sl   08:47   0:00 /usr/libexec/ibus-portal
+user        2828  0.0  0.6 760236 29824 ?        Ssl  08:47   0:00 /usr/libexec/evolution-addressbook-factory
+user        2850  0.0  0.1 318440  6400 ?        Ssl  08:47   0:00 /usr/libexec/gvfs-goa-volume-monitor
+user        2855  0.0  0.1 398044  7936 ?        Ssl  08:47   0:00 /usr/libexec/gvfs-afc-volume-monitor
+user        2861  0.0  0.1 318460  6528 ?        Ssl  08:47   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+user        2866  0.0  0.1 319428  7040 ?        Ssl  08:47   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+user        2883  0.0  0.1 245440  7296 ?        Sl   08:47   0:00 /usr/libexec/ibus-engine-simple
+user        2920  0.0  0.1 544380  8960 ?        Sl   08:47   0:00 /usr/libexec/gvfsd-trash --spawner :1.19 /org/gtk/gvfs/exec_spaw/0
+user        2954  0.0  0.3 710288 14672 ?        Ssl  08:47   0:00 /usr/libexec/xdg-desktop-portal
+user        3000  0.0  0.6 818484 32284 ?        SNsl 08:47   0:00 /usr/libexec/tracker-miner-fs-3
+user        3001  0.0  0.8 565080 40732 ?        Ssl  08:47   0:01 /usr/libexec/xdg-desktop-portal-gnome
+user        3027  0.0  0.5 2536104 27024 ?       Sl   08:47   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+user        3030  0.0  1.5 622476 75596 ?        Ssl  08:47   0:01 /usr/libexec/gsd-xsettings
+user        3053  0.0  0.5 426432 26332 ?        Ssl  08:47   0:00 /usr/libexec/xdg-desktop-portal-gtk
+user        3078  0.1  0.5 275776 24952 ?        Sl   08:47   0:02 /usr/libexec/ibus-x11
+user        3088  0.0  0.0  28120  1448 ?        S    08:47   0:00 /usr/bin/VBoxClient --clipboard
+user        3089  0.0  0.0 226928  4392 ?        Sl   08:47   0:00 /usr/bin/VBoxClient --clipboard
+user        3097  0.2  2.2 1263112 107016 ?      Sl   08:47   0:03 /usr/libexec/mutter-x11-frames
+user        3115  0.0  0.0  28120  1448 ?        S    08:47   0:00 /usr/bin/VBoxClient --vmsvga-session
+user        3116  0.0  0.0 160224  2344 ?        Sl   08:47   0:00 /usr/bin/VBoxClient --vmsvga-session
+user        3166  0.0  0.1 244972  6400 ?        Ssl  08:47   0:00 /usr/libexec/gvfsd-metadata
+user        3210  0.2  1.3 2815400 62328 ?       Sl   08:47   0:03 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+user        3248  0.0  0.5 500376 26500 ?        Sl   08:48   0:00 /usr/bin/update-notifier
+root        3336  0.0  0.0      0     0 ?        I    08:48   0:00 [kworker/u5:4-events_unbound]
+user        3563  0.0  0.1 396900  8320 ?        Sl   08:52   0:00 /usr/libexec/gvfsd-recent --spawner :1.19 /org/gtk/gvfs/exec_spaw/1
+root        3629  0.0  0.0      0     0 ?        I    08:53   0:00 [kworker/1:1-events]
+root        3952  0.0  0.0      0     0 ?        I    08:55   0:00 [kworker/0:2-events]
+root        3976  0.6  0.8 585804 40312 ?        Ssl  08:55   0:05 /usr/libexec/fwupd/fwupd
+root        4221  0.0  0.0      0     0 ?        S    08:56   0:00 [psimon]
+user        4279  2.5  5.3 34287884 254300 ?     SLl  08:56   0:19 /opt/yandex/browser/yandex_browser
+user        4287  0.0  0.0  17096  1792 ?        S    08:56   0:00 cat
+user        4288  0.0  0.0  17096  1792 ?        S    08:56   0:00 cat
+user        4290  0.0  0.0 33577900 3584 ?       Sl   08:56   0:00 /opt/yandex/browser/chrome_crashpad_handler --monitor-self --monitor-self-annotation=ptype=crashpad-handler --database=/home/user/.config/yandex-browser/Crash Reports --metrics-dir=/home/user/.config/yandex-browser --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Ubuntu 24.04.1 LTS --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=24.10.4.808 --initial-client-fd=5 --shared-client-connection
+user        4292  0.0  0.0 33568664 3200 ?       Sl   08:56   0:00 /opt/yandex/browser/chrome_crashpad_handler --no-periodic-tasks --monitor-self-annotation=ptype=crashpad-handler --database=/home/user/.config/yandex-browser/Crash Reports --url=https://crash-reports.browser.yandex.net/submit --annotation=channel=stable --annotation=lsb-release=Ubuntu 24.04.1 LTS --annotation=plat=Linux --annotation=prod=Yandex_Linux --annotation=ver=24.10.4.808 --initial-client-fd=4 --shared-client-connection
+user        4298  0.0  1.4 33963836 66944 ?      S    08:56   0:00 /opt/yandex/browser/yandex_browser --type=zygote --no-zygote-sandbox --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable
+user        4299  0.0  0.0   3080  1920 ?        S    08:56   0:00 /opt/yandex/browser/yandex_browser-sandbox /opt/yandex/browser/yandex_browser --type=zygote --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable
+user        4300  0.0  1.3 33963696 66176 ?      S    08:56   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable
+user        4302  0.0  0.3 33963832 16800 ?      S    08:56   0:00 /opt/yandex/browser/yandex_browser --type=zygote --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable
+user        4326  0.3  2.6 34185344 127196 ?     Sl   08:56   0:02 /opt/yandex/browser/yandex_browser --type=gpu-process --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable --gpu-preferences=UAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --gpu-process-kind=sandboxed --shared-files --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4333  0.7  2.4 33951620 116664 ?     Sl   08:56   0:05 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable --process-name=Network Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4353  0.0  1.0 34006044 50404 ?      Sl   08:56   0:00 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable --process-name=Storage Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4421  0.0  2.4 1212191716 116108 ?   Sl   08:56   0:00 /opt/yandex/browser/yandex_browser --type=renderer --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --ya-custo-process --enable-instaserp --change-stack-guard-on-fork=enable --lang=en-US --num-raster-threads=1 --renderer-client-id=7 --time-ticks-at-unix-epoch=-1735008272851151 --launch-time-ticks=742971781 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4429  0.2  3.0 1212203228 147876 ?   Sl   08:56   0:01 /opt/yandex/browser/yandex_browser --type=renderer --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --ya-custo-process --enable-instaserp --change-stack-guard-on-fork=enable --lang=en-US --num-raster-threads=1 --renderer-client-id=8 --time-ticks-at-unix-epoch=-1735008272851151 --launch-time-ticks=743085243 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4449  0.9  4.2 1212259520 205384 ?   Sl   08:56   0:07 /opt/yandex/browser/yandex_browser --type=renderer --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --web-ntp-url-for-renderer=https://webntp.yandex.ru/ --translate-security-origin=https://browser.translate.yandex.net/ --enable-instaserp --change-stack-guard-on-fork=enable --disable-gpu-compositing --lang=en-US --num-raster-threads=1 --renderer-client-id=18 --time-ticks-at-unix-epoch=-1735008272851151 --launch-time-ticks=744336364 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        4461  0.0  1.6 34020552 79488 ?      Sl   08:56   0:00 /opt/yandex/browser/yandex_browser --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=none --user-id=fa3a45dd-4441-48b2-ae65-60afe4e34da3 --brand-id=yandex --crashpad-handler-pid=4290 --enable-crash-reporter=aec3b1d8-47f1-42de-b055-6729955e3fe4,stable --change-stack-guard-on-fork=enable --process-name=Audio Service --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,7999740000541951002,6862399864021599243,262144 --enable-features=InstallerNewIdentity2024 --disable-features=EyeDropper --variations-seed-version
+user        5289  115 38.5 6543128 1839636 ?     SLl  08:59  10:55 /home/user/Downloads/pycharm-community-2024.3.1/bin/pycharm
+user        5407  0.0  0.0   3824  1920 ?        S    09:00   0:00 /home/user/Downloads/pycharm-community-2024.3.1/bin/fsnotifier
+user        5439  0.0  0.1  20076  5376 pts/0    Ss   09:00   0:00 /bin/bash --rcfile /home/user/Downloads/pycharm-community-2024.3.1/plugins/terminal/shell-integrations/bash/bash-integration.bash -i
+root        5701  0.0  0.0      0     0 ?        I    09:04   0:00 [kworker/u5:2-events_power_efficient]
+user        5789  1.2  1.1 705632 54860 ?        Ssl  09:06   0:02 /usr/libexec/gnome-terminal-server
+user        5799  0.0  0.1  19932  5376 pts/1    Ss+  09:06   0:00 bash
+user        5930  0.1  1.1 281588 56320 ?        S    09:07   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=zygote --no-zygote-sandbox --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/user/jcef_5289.log
+user        5931  0.1  1.1 281576 56448 ?        S    09:07   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/user/jcef_5289.log
+user        5933  0.0  0.3 281600 14836 ?        S    09:07   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --log-file=/home/user/jcef_5289.log
+user        5952  0.5  2.2 1133552 107344 ?      Sl   09:08   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=gpu-process --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --disable-in-process-stack-traces --log-file=/home/user/jcef_5289.log --shared-files --field-trial-handle=0,i,3662693786449672640,6108298105972848939,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+user        5961  0.0  0.8 577156 38548 ?        Sl   09:08   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=utility --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --log-file=/home/user/jcef_5289.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3662693786449672640,6108298105972848939,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+user        5966  0.3  1.5 724728 76144 ?        Sl   09:08   0:00 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --lang=en-US --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --log-file=/home/user/jcef_5289.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3662693786449672640,6108298105972848939,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+user        5980  1.5  2.3 49638220 110804 ?     Sl   09:08   0:01 /home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/jcef_helper --type=renderer --locales-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib/locales --log-severity=disable --resources-dir-path=/home/user/Downloads/pycharm-community-2024.3.1/jbr/lib --user-data-dir=/home/user/.cache/JetBrains/PyCharmCE2024.3/jcef_cache --disable-in-process-stack-traces --autoplay-policy=no-user-gesture-required --force-device-scale-factor=1.0 --log-file=/home/user/jcef_5289.log --lang=en-US --num-raster-threads=1 --renderer-client-id=5 --time-ticks-at-unix-epoch=-1735008272851151 --launch-time-ticks=1411893413 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,3662693786449672640,6108298105972848939,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+user        6018  500  0.0  22420  4480 pts/0    R+   09:09   0:00 ps aux
