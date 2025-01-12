@@ -15,21 +15,18 @@ def get_mean_size(ls_output: List[str]) -> float:
     count = 0
     total_height = 0
     for line in ls_output[1:]:
-        # print(line)
         if line.strip():
-            # print(line)
             count += 1
-            # print(line.split()[4])
             total_height += float(line.split()[4])
+    if count == 0:
+        raise ZeroDivisionError("Ошибка: деление на 0 невозможно!")
     return total_height / count
 
 
 if __name__ == '__main__':
-    data: List[str] = sys.stdin.readlines()
-    mean_size: float = get_mean_size(data)
-    # for line in data:
-    #     print(line.split())
-    print(round(mean_size, 2))
-    # for line in str:
-    #     print(line)
-    # print(data)
+    try:
+        data: List[str] = sys.stdin.readlines()
+        mean_size: float = get_mean_size(data)
+        print(round(mean_size, 2))
+    except ZeroDivisionError as exc:
+        print(exc)
