@@ -38,10 +38,31 @@ import sys
 
 
 def decrypt(encryption: str) -> str:
-    ...
+    number_of_points = 0
+    encryption_len = len(encryption)
+    list_of_encryption_chars = list(encryption)
+    for key in range(encryption_len-1, -1, -1):
+        if list_of_encryption_chars[key] == '.':
+            number_of_points += 1
+            if list_of_encryption_chars[key-1] != '.':
+                if number_of_points == 1:
+                    list_of_encryption_chars.pop(key)
+                    number_of_points = 0
+        if list_of_encryption_chars[key] != '.':
+            if number_of_points >= 2:
+                del list_of_encryption_chars[key:key+3]
+                # list_of_encryption_chars.pop(key)
+                # list_of_encryption_chars.pop(key+1)
+                # # list_of_encryption_chars.pop(key+1)
+                number_of_points -= 2
+    return ''.join(list_of_encryption_chars)
+
+
+
 
 
 if __name__ == '__main__':
     data: str = sys.stdin.read()
+    # test_data = 'абраа..-.кадабра'
     decryption: str = decrypt(data)
     print(decryption)
