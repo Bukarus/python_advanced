@@ -35,6 +35,7 @@ $ echo  ‘абраа..-.кадабра’ | python3 decrypt.py
 """
 
 import sys
+import re
 
 
 def decrypt(encryption: str) -> str:
@@ -58,11 +59,26 @@ def decrypt(encryption: str) -> str:
     return ''.join(list_of_encryption_chars)
 
 
+def process_string(s):
+    # Удаляем одну точку после буквы
+    s = re.sub(r'([^\s.])\.([^.])', r'\1\2', s)
+    # Удаляем две точки, если они следуют за символом
+    s = re.sub(r'([^\s.])\.\.', '', s)
+    return s
+
+def decrypt2(encryption: str) -> str:
+    current_text = encryption
+    # Продолжаем обрабатывать строку, пока есть изменения
+    while True:
+        new_text = process_string(current_text)
+        if new_text == current_text:  # Если изменений больше нет, выходим из цикла
+            break
+        current_text = new_text
+    return current_text
 
 
 
 if __name__ == '__main__':
     data: str = sys.stdin.read()
-    # test_data = 'абраа..-.кадабра'
-    decryption: str = decrypt(data)
+    decryption: str = decrypt2(data)
     print(decryption)
