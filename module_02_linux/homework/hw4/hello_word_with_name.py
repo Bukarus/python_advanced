@@ -8,14 +8,13 @@
 """
 import datetime
 import sys
-
 from flask import Flask
 
 app = Flask(__name__)
 
 weekdays_tuple = ('понедельника', 'вторника', 'среды', 'четверга', 'пятницы', 'субботы', 'воскрсенья')
-weekdays_list = ['понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота', 'воскрсенье']
-weekdays_dict = {0: 'понедельник', 1: 'вторник', 2: 'среда', 3: 'четверг', 4: 'пятница', 5: 'суббота', 6: 'воскрсенье'}
+weekdays_list = ['понедельника', 'вторника', 'среды', 'четверга', 'пятницы', 'субботы', 'воскрсенья']
+weekdays_dict = {0: 'понедельника', 1: 'вторника', 2: 'среды', 3: 'четверга', 4: 'пятницы', 5: 'субботы', 6: 'воскрсенья'}
 
 @app.route('/hello-world/<username>')
 def hello_world(username: str):
@@ -23,7 +22,7 @@ def hello_world(username: str):
     print(sys.getsizeof(weekdays_list))
     print(sys.getsizeof(weekdays_dict))
     weekday = datetime.datetime.today().weekday()
-    return f"Привет, {username}! Хорошей {weekdays_dict[weekday]}"
+    return f"Привет, {username}! Хорошей {weekdays_tuple[weekday]}!"
 
 
 if __name__ == '__main__':
