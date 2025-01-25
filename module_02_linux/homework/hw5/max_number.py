@@ -18,10 +18,18 @@ from flask import Flask
 app = Flask(__name__)
 
 
-@app.route("/max_number/...")
-def max_number():
-    ...
-
+@app.route('/max_number/<path:numbers>')
+def max_number(numbers):
+    """
+    Find max number in url_address
+    :param numbers: the relative path
+    :return: str answer about max number response
+    """
+    num_list = list(map(int, numbers.split('/')))
+    max_num = max(num_list)
+    response_text = f"Максимальное переданное число <i>{max_num}</i>"
+    return response_text, 200
 
 if __name__ == "__main__":
+    print(help(max_number))
     app.run(debug=True)
