@@ -39,8 +39,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 @app.route("/head_file/<int:size>/<path:relative_path>")
 def head_file(size: int, relative_path: str):
     abs_path = os.path.join(BASE_DIR, relative_path)
-    print(BASE_DIR)
-    print(abs_path)
+    # print(BASE_DIR)
+    # print(abs_path)
     with open(abs_path, 'r', encoding='utf-8') as user_file:
         text = user_file.read(size)
         response_text = f"{abs_path} {len(text)}<br>{text}"
