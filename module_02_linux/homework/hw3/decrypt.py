@@ -77,8 +77,23 @@ def decrypt2(encryption: str) -> str:
     return current_text
 
 
+def decrypt3(decryption: str) -> str:
+    result = []
+
+    for ch in decryption:
+        result.append(ch)
+
+        if len(result) > 2 and (result[-1], result[-2]) == ('.', '.'):
+            result.pop()
+            result.pop()
+            if result:
+                result.pop()
+
+    return "".join(ch for ch in result if ch != '.')
+
+
 
 if __name__ == '__main__':
     data: str = sys.stdin.read()
-    decryption: str = decrypt2(data)
+    decryption: str = decrypt3(data)
     print(decryption)
