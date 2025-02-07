@@ -1,6 +1,6 @@
 import unittest
 
-from practice.testing_age.tests.social_age import get_social_status
+from ..social_age import get_social_status
 
 
 class TestSocialAge(unittest.TestCase):
