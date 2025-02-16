@@ -1,6 +1,6 @@
 import unittest
 
-from testing_age.social_age import get_social_status
+from practice.testing_age.social_age import get_social_status
 
 # get_social_status(age=15)
 
